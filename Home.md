@@ -2,12 +2,22 @@ Welcome to the HTW-Hackt.github.io wiki!
 
 # Maintaining
 
-The Jekyll workflow is an automated process that builds and deploys your Jekyll website whenever you push changes to the repository. GitHub Pages uses Jekyll to automatically transform Markdown files, HTML, and other assets into a static website, which can then be served directly from the repository.
-
-So basically maintenance free (;
+The Jekyll workflow is an automated process that builds and deploys your Jekyll website whenever you push changes to the repository. GitHub Pages uses Jekyll to automatically transform Markdown files, HTML, and other assets into a static website, which can then be served directly from the repository. So basically maintenance free (;
 
 However we **appreciate everyone how wants to maintain this website with content**.
 If you want to publish a blogpost or something else about a CTF we did, an event or your research or projects please reach out to the @admin Team on our [discord](https://discord.gg/qeaqg8Sb86).
+
+blogpsts must be in .md Format and contain the following frontmatter:
+
+```yaml
+---
+layout: blogpost
+title: <Your Title>
+author: <Your Name or Pseudonym>
+date: <Your Date of publishing>
+description: <Your Teaser Text/Summary>
+---
+```
 
 ## Developing
 
