@@ -36,8 +36,6 @@ source "https://rubygems.org"
 gem "github-pages", group: :jekyll_plugins
 ```
 
-Add the Gemfile to you `.gitignore` as we do not want to unnecessarily publish it.
-
 Run `bundle install`.
 
 ## Test Locally
