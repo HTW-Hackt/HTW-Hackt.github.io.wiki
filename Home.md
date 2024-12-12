@@ -26,9 +26,4 @@ To become part of the WebDev team please reach out via our @WebDev Team on our [
 If you want to work on existing issues or implement new features please use a dedicated branch.
 The branch name should be set according to the feature you want to implement or issue you want to fix.
 
-## Local Testing
-
-To test your local content you can use a quick hack and host just static files via `python3 -m http.server`.
-
-
 
