@@ -1,13 +1,12 @@
 To test your local content you can use a quick hack and host just static files via `python3 -m http.server`. This is not really useful tho.
 
-# On a Mac (Apple Silicon)
-
-## Setup
+# Setup
 
 Install and initialise Ruby management:
 
+MacOS, using [homebrew](https://brew.sh): `brew install rbenv`
+
 ```
-brew install rbenv
 rbenv init
 
 echo 'eval "$(rbenv init - zsh)"' >> ~/.zshrc
@@ -38,7 +37,7 @@ gem "github-pages", group: :jekyll_plugins
 
 Run `bundle install`.
 
-## Test Locally
+# Serve Locally
 
 To serve the site locally run: `bundle exec jekyll serve`
 
