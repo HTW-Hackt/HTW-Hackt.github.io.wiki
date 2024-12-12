@@ -40,9 +40,6 @@ Run `bundle install`.
 
 ## Test Locally
 
-In the `_config.yml` add `url: "http://localhost:8000"`.
-**Make sure to revert this change before pushing.**
-
 To serve the site locally run: `bundle exec jekyll serve`
 
 
