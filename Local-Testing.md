@@ -1,3 +1,5 @@
+To test your local content you can use a quick hack and host just static files via `python3 -m http.server`. This is not really useful tho.
+
 # On a Mac (Apple Silicon)
 
 ## Setup
